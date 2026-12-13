@@ -143,12 +143,12 @@ const DAYS = {
   11: { t: "quiz", title: "Квіз №3", levels: { "новачок": QUIZ_NOVICE[2], "середній": QUIZ_MID[4], "досвідчений": QUIZ_PRO[4] } },
   12: { t: "read", title: "Гайд від лікарки Марії", url: "https://drive.google.com/file/d/1lhgpPxjeUP4Rk8Fwub0N05I81s23Gu_b/view?usp=sharing", codeInput: true, body: "Відкрий гайд, знайди кодове слово і введи його тут. За правильне слово — 10 фішок." },
   13: { t: "giveaway", title: "Недільний розіграш №2", eventId: "giveaway_1213", image: "img/giveaway_1213.png", body: "Щоб взяти участь, потрібно 30 фішок на балансі. Один учасник — одна участь." },
-  14: { t: "read", title: "Порада від селектора", body: "Обери турнір, який відповідає твоєму банкролу. Нижче три варіанти.", plates: [
-          { name: "ВСТАВТЕ НАЗВУ ТУРНІРУ 1", abi: "ВСТАВТЕ ABI" },
-          { name: "ВСТАВТЕ НАЗВУ ТУРНІРУ 2", abi: "ВСТАВТЕ ABI" },
-          { name: "ВСТАВТЕ НАЗВУ ТУРНІРУ 3", abi: "ВСТАВТЕ ABI" }
+  14: { t: "read", title: "Порада від селектора на цей тиждень", body: "Інформація для ознайомлення, додаткових дій не потрібно.", plates: [
+          { name: "ATOM - ROAD TO WINAMAX SERIES 50 € (Winamax)", abi: "Нд 20.12, 20:45, для початківців на мікролімітах" },
+          { name: "COSMIC - ROAD TO 5 MILLION EVENT (Winamax)", abi: "Вт 15.12, 23:30, хороша турбінка для середнього рівня" },
+          { name: "#5: $125 Holiday Bounty Hunters (GGPoker)", abi: "Чт 17.12, Івентовий турнір нової серії WINTER GIVEAWAY SERIES на GG для про-рівня" }
         ] },
-  15: { t: "video", title: "Мінітренування №2", url: "https://www.youtube.com/watch?v=ВСТАВТЕ_ID_МІНІ_2", hint: "Переглянь відео до кінця. Ведучий назве кодове слово. Повернись сюди і введи його." },
+  15: { t: "video", title: "Мінітренування №2", url: "https://youtu.be/30LHAtxGUF8", hint: "Переглянь відео до кінця. Ведучий назве кодове слово. Повернись сюди і введи його." },
   16: { t: "quiz", title: "Квіз №4", levels: { "новачок": QUIZ_NOVICE[3], "середній": QUIZ_MID[2], "досвідчений": QUIZ_PRO[2] } },
   17: { t: "giveaway", title: "Розіграш балансу 50$", eventId: "giveaway_1217", body: "Розіграш балансу для гри. Для участь в розіграші фішки не потрібні." },
   18: { t: "quiz", title: "Квіз №5", levels: { "новачок": QUIZ_NOVICE[4], "середній": QUIZ_MID[5], "досвідчений": QUIZ_PRO[5] } },
